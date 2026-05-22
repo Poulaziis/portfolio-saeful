@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Saeful Fuad</title>
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+<link
+rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- AOS Animation -->
+<link
+  href="https://unpkg.com/aos@2.3.4/dist/aos.css"
+  rel="stylesheet">
+  <!-- CSS -->
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+    <!-- LOADER -->
+     <div id="loader">
+        <div class="spinner"></div>
+    </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">
+        Saeful Fuad
+      </a>
+      <button class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link nav-scroll" href="#home">
+              Home
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link nav-scroll" href="#about">
+              About
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link nav-scroll" href="#skills">
+                Skills
+            </a>
+            </li>
+
+          <li class="nav-item">
+            <a class="nav-link nav-scroll" href="#portfolio">
+              Portfolio
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link nav-scroll" href="#contact">
+              Contact
+            </a>
+          </li>
+        </ul>
+        <button id="darkModeToggle" class="btn btn-outline-light ms-3">
+            <i class="bi bi-moon-stars-fill"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero">
+    <div class="container text-center"
+data-aos="fade-up">
+      <h1 class="title">
+        Saeful Fuad
+      </h1>
+      <p class="subtitle">
+        Saya adalah
+        <span id="typing"></span>
+      </p>
+      <a href="#" class="btn btn-primary btn-lg mt-3">
+        Lihat Portfolio
+      </a>
+    </div>
+
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="about section-padding">
+
+    <div class="container">
+      <div class="row align-items-center">
+        <!-- FOTO -->
+        <div class="col-lg-4"
+data-aos="fade-right">
+          <img
+            src="assets/img/profile.jpg"
+            class="img-fluid profile-img"
+            alt="Profile">
+        </div>
+
+        <!-- DESKRIPSI -->
+        <div class="col-lg-8"
+data-aos="fade-left">
+          <h2 class="about-title">
+            Tentang Saya
+          </h2>
+          <p class="about-text">
+            Saya adalah mahasiswa Teknik Informatika yang memiliki minat dalam pengembangan website modern, aplikasi Android, UI/UX design, dan teknologi digital.
+          </p>
+
+          <p class="about-text">
+            Saya senang belajar teknologi baru dan membuat project kreatif untuk meningkatkan kemampuan programming.
+          </p>
+
+          <!-- BIODATA -->
+          <div class="row mt-4">
+            <div class="col-md-6">
+              <ul class="info-list">
+                <li>
+                  <strong>Nama:</strong>
+                  Saeful Fuad
+                </li>
+                <li>
+                  <strong>Status:</strong>
+                  Mahasiswa
+                </li>
+                <li>
+                  <strong>Jurusan:</strong>
+                  Teknik Informatika
+                </li>
+              </ul>
+            </div>
+
+            <div class="col-md-6">
+              <ul class="info-list">
+                <li>
+                  <strong>Email:</strong>
+                  saeful@example.com
+                </li>
+                <li>
+                  <strong>Skill:</strong>
+                  HTML, CSS, JS
+                </li>
+                <li>
+                  <strong>Hobi:</strong>
+                  Olahraga
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION -->
+<section id="skills"
+class="skills section-padding"
+data-aos="fade-up">
+
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="skills-title">
+        My Skills
+      </h2>
+      <p>
+        Beberapa kemampuan yang saya pelajari
+      </p>
+    </div>
+
+    <div class="row">
+
+      <!-- LEFT -->
+      <div class="col-lg-6">
+
+        <!-- HTML -->
+        <div class="skill-item">
+
+          <div class="d-flex justify-content-between">
+            <span>HTML</span>
+            <span>90%</span>
+          </div>
+
+          <div class="progress">
+            <div class="progress-bar html-bar"></div>
+          </div>
+        </div>
+
+        <!-- CSS -->
+        <div class="skill-item">
+
+          <div class="d-flex justify-content-between">
+            <span>CSS</span>
+            <span>85%</span>
+          </div>
+
+          <div class="progress">
+            <div class="progress-bar css-bar"></div>
+          </div>
+        </div>
+
+        <!-- JAVASCRIPT -->
+        <div class="skill-item">
+
+          <div class="d-flex justify-content-between">
+            <span>JavaScript</span>
+            <span>75%</span>
+          </div>
+
+          <div class="progress">
+            <div class="progress-bar js-bar"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT -->
+      <div class="col-lg-6">
+
+        <!-- BOOTSTRAP -->
+        <div class="skill-item">
+
+          <div class="d-flex justify-content-between">
+            <span>Bootstrap</span>
+            <span>85%</span>
+          </div>
+
+          <div class="progress">
+            <div class="progress-bar bootstrap-bar"></div>
+          </div>
+        </div>
+
+        <!-- PHP -->
+        <div class="skill-item">
+
+          <div class="d-flex justify-content-between">
+            <span>PHP</span>
+            <span>70%</span>
+          </div>
+
+          <div class="progress">
+            <div class="progress-bar php-bar"></div>
+          </div>
+        </div>
+
+        <!-- JAVA -->
+        <div class="skill-item">
+
+          <div class="d-flex justify-content-between">
+            <span>Java Android</span>
+            <span>80%</span>
+          </div>
+
+          <div class="progress">
+            <div class="progress-bar java-bar"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO SECTION -->
+<section id="portfolio" class="portfolio section-padding">
+
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="portfolio-title">
+        My Projects
+      </h2>
+      <p>
+        Beberapa project yang pernah saya buat
+      </p>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- PROJECT 1 -->
+      <div class="col-lg-4 col-md-6"
+data-aos="zoom-in">
+
+        <div class="portfolio-card">
+
+          <img
+            src="assets/img/project1.jpg"
+            class="img-fluid"
+            alt="Project 1">
+
+          <div class="portfolio-content">
+            <h4>DesaJaya App</h4>
+            <p>
+                Aplikasi pendataan penduduk desa berbasis Android.
+            </p>
+            <button class="btn btn-primary"
+            data-bs-toggle="modal"
+            data-bs-target="#projectModal1">
+            Detail Project
+            </button>
+            </div>
+        </div>
+      </div>
+
+      <!-- PROJECT 2 -->
+      <div class="col-lg-4 col-md-6"
+data-aos="zoom-in">
+        <div class="portfolio-card">
+
+          <img
+            src="assets/img/project2.jpg"
+            class="img-fluid"
+            alt="Project 2">
+
+          <div class="portfolio-content">
+            <h4>Website Portfolio</h4>
+            <p>
+              Website portfolio modern menggunakan
+              HTML CSS dan Bootstrap.
+            </p>
+            <button
+            class="btn btn-primary"
+            data-bs-toggle="modal"
+            data-bs-target="#projectModal2">
+            Detail Project
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJECT 3 -->
+      <div class="col-lg-4 col-md-6" data-aos="zoom-in">
+        <div class="portfolio-card">
+
+          <img
+            src="assets/img/project3.jpg"
+            class="img-fluid"
+            alt="Project 3">
+
+          <div class="portfolio-content">
+            <h4>Dashboard Data</h4>
+            <p>
+              Dashboard analitik data dengan
+              tampilan modern dan responsive.
+            </p>
+            <button
+            class="btn btn-primary"
+            data-bs-toggle="modal"
+            data-bs-target="#projectModal3">
+            Dettail Project
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- MODAL PROJECT 1 -->
+<div class="modal fade"
+id="projectModal1"
+tabindex="-1">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <!-- HEADER -->
+      <div class="modal-header">
+        <h5 class="modal-title">
+          DesaJaya App
+        </h5>
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="modal">
+        </button>
+      </div>
+      <!-- BODY -->
+      <div class="modal-body">
+        <img
+          src="assets/img/project1.jpg"
+          class="img-fluid rounded mb-4">
+        <p>
+          DesaJaya adalah aplikasi Android
+          untuk pendataan penduduk desa.
+        </p>
+        <p>
+          Fitur:
+          CRUD data warga,
+          detail penduduk,
+          dan dashboard informasi.
+        </p>
+        <p>
+          Teknologi:
+          Java,
+          Android Studio,
+          SQLite.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- MODAL PROJECT 2 -->
+<div class="modal fade"
+id="projectModal2"
+tabindex="-1">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <!-- HEADER -->
+      <div class="modal-header">
+        <h5 class="modal-title">
+          Website Portfolio
+        </h5>
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="modal">
+        </button>
+      </div>
+      <!-- BODY -->
+      <div class="modal-body">
+        <img
+          src="assets/img/project2.jpg"
+          class="img-fluid rounded mb-4">
+        <p>
+          Website portfolio modern
+          dengan desain responsive
+          dan animasi premium.
+        </p>
+        <p>
+          Fitur:
+          dark mode,
+          typing animation,
+          scroll animation,
+          responsive mobile.
+        </p>
+        <p>
+          Teknologi:
+          HTML,
+          CSS,
+          Bootstrap,
+          JavaScript.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- MODAL PROJECT 3 -->
+<div class="modal fade"
+id="projectModal3"
+tabindex="-1">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+
+      <!-- HEADER -->
+      <div class="modal-header">
+        <h5 class="modal-title">
+          Dashboard Data
+        </h5>
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="modal">
+        </button>
+      </div>
+      <!-- BODY -->
+      <div class="modal-body">
+        <img
+          src="assets/img/project3.jpg"
+          class="img-fluid rounded mb-4">
+        <p>
+          Dashboard analitik data
+          modern untuk monitoring
+          dan visualisasi data.
+        </p>
+        <p>
+          Fitur:
+          statistik data,
+          chart visual,
+          responsive dashboard.
+        </p>
+        <p>
+          Teknologi:
+          Bootstrap,
+          Chart.js,
+          JavaScript.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- CONTACT SECTION -->
+<section id="contact" class="contact section-padding" data-aos="fade-up">
+
+  <div class="container">
+
+    <div class="text-center mb-5">
+
+      <h2 class="contact-title">
+        Contact Me
+      </h2>
+      <p>
+        Silahkan hubungi saya melalui form berikut
+      </p>
+    </div>
+
+    <div class="row justify-content-center">
+
+      <div class="col-lg-8">
+
+        <!-- FORM -->
+        <form 
+          class="contact-form"
+          action="https://formspree.io/f/mdajzkvk"
+          method="POST">
+
+          <!-- NAMA -->
+          <div class="mb-3">
+            <input
+              type="text"
+              name="nama"
+              class="form-control"
+              placeholder="Nama Lengkap"
+              required
+            >
+          </div>
+
+          <!-- EMAIL -->
+          <div class="mb-3">
+            <input
+              type="email"
+              name="email"
+              class="form-control"
+              placeholder="Email"
+              required
+            >
+          </div>
+
+          <!-- PESAN -->
+          <div class="mb-3">
+            <textarea
+              name="pesan"
+              class="form-control"
+              rows="5"
+              placeholder="Pesan"
+              required
+            ></textarea>
+          </div>
+
+          <!-- BUTTON -->
+          <div class="text-center">
+            <button 
+              type="submit"
+              class="btn btn-primary btn-lg"
+            >
+              Kirim Pesan
+            </button>
+          </div>
+
+        </form>
+
+      </div>
+
+    </div>
+
+    <!-- SOCIAL MEDIA -->
+    <div class="social-media text-center mt-5">
+      <a href="https://www.instagram.com/sfl_fddzzzzz/" class="social-link">
+        Instagram
+      </a>
+      <a href="https://wa.me/62852369147" class="social-link">
+        Whatsapp
+      </a>
+      <a href="https://glints.com/id/profile" class="social-link">
+        Glints
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+  <div class="container text-center">
+    <p>
+      © 2026 Portfolio Saeful Fuad
+    </p>
+  </div>
+</footer>
+
+<!-- SCROLL TOP BUTTON -->
+     <button id="scrollTopBtn">
+        <i class="bi bi-arrow-up-short"></i>
+    </button>
+<!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<!-- AOS JS -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<!-- Typed JS -->
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+<!-- Main JS -->
+<script src="assets/js/main.js"></script>
+</body>
+
+</html>
